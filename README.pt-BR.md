@@ -1,4 +1,4 @@
-m,                                                                                                                          <p align="center">
+<p align="center">
   <img src="docs/images/banner.png" alt="Banner do Stride & Sire" width="100%">
 </p>
 
@@ -33,7 +33,7 @@ do espírito do jogo base. Camelo e Lhama ficam deliberadamente fora de escopo �
 este mod é sobre a família dos cavalos.
 
 <p align="center">
-  <img src="docs/images/showcase-overview.png" alt="Cavalo usando ferradura de ouro e alforje de prata." width="700">
+  <img src="docs/images/all.png" alt="Cavalos Preto Absoluto, Albino e Pangaré Prateado usando os novos alforjes 3D e ferraduras" width="700">
 </p>
 
 ## Visão geral
@@ -242,10 +242,13 @@ dos pais já carrega — cruzar de forma seletiva mantém o traço na linhagem.
 
 ## Fase D — Genética Mendeliana de Pelagem
 
-<p align="center">
-  <!-- TODO: adicionar screenshot das três pelagens exclusivas -->
-  <img src="docs/images/coat-genetics.png" alt="Um Cavalo exibindo uma das três pelagens Mendelianas exclusivas" width="600">
-</p>
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/images/obsidiana.png" alt="Pelagem exclusiva Preto Absoluto" width="240"><br><b>Preto Absoluto</b></td>
+    <td align="center"><img src="docs/images/albino.png" alt="Pelagem exclusiva Albino" width="240"><br><b>Albino</b></td>
+    <td align="center"><img src="docs/images/dapple.png" alt="Pelagem exclusiva Pangaré Prateado" width="240"><br><b>Pangaré Prateado</b></td>
+  </tr>
+</table>
 
 O sorteio de cor vanilla do cavalo não é mais a história completa. Três
 pelagens nunca aparecem num Cavalo spawnado selvagem — elas só existem como
@@ -257,7 +260,7 @@ cor no vanilla e ficam de fora.
 
 | Pelagem | Aparência |
 |---|---|
-| Preto Absoluto | Preto sólido e profundo — mais escuro e brilhante que o "Black" vanilla, sem marcações |
+| Preto Absoluto | Preto obsidiana profundo com sutis reflexos roxos — mais escuro que o "Black" vanilla, sem marcações |
 | Albino | Branco sólido com crina/cauda também brancas e olhos rosados/vermelhos (o "White" vanilla mantém a crina contrastante) |
 | Pangaré Prateado | Um padrão de manchas metálicas prateadas sem equivalente no vanilla |
 

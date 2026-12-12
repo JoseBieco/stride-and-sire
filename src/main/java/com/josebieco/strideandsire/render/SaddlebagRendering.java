@@ -24,8 +24,8 @@ public final class SaddlebagRendering {
      * Texture size of the 3D side-bag model ({@code client.SaddlebagModel}); every {@link #bagTexture} PNG has exactly
      * this size. Mirrored by {@code tools/pixelart/generate.py} and pinned by {@code AssetCompletenessTest}.
      */
-    public static final int MODEL_TEXTURE_WIDTH = 32;
-    public static final int MODEL_TEXTURE_HEIGHT = 16;
+    public static final int MODEL_TEXTURE_WIDTH = 64;
+    public static final int MODEL_TEXTURE_HEIGHT = 32;
 
     private SaddlebagRendering() {}
 
