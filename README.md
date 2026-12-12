@@ -33,7 +33,7 @@ game's spirit. Camels and Llamas are intentionally out of scope; this mod is
 about the horse family.
 
 <p align="center">
-  <img src="docs/images/showcase-overview.png" alt="A horse wearing a Netherite horseshoe and a Gold saddlebag" width="700">
+  <img src="docs/images/all.png" alt="Obsidian, Albino, and Silver Dapple horses wearing redesigned 3D saddlebags and horseshoes" width="700">
 </p>
 
 ## Features at a glance
@@ -239,10 +239,13 @@ already carries it — breeding selectively keeps a trait in the line.
 
 ## Phase D — Mendelian Coat Genetics
 
-<p align="center">
-  <!-- TODO: add a screenshot of the three exclusive coats -->
-  <img src="docs/images/coat-genetics.png" alt="A Horse showing one of the three exclusive Mendelian coats" width="600">
-</p>
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/images/obsidiana.png" alt="Obsidian exclusive horse coat" width="240"><br><b>Obsidian</b></td>
+    <td align="center"><img src="docs/images/albino.png" alt="Albino exclusive horse coat" width="240"><br><b>Albino</b></td>
+    <td align="center"><img src="docs/images/dapple.png" alt="Silver Dapple exclusive horse coat" width="240"><br><b>Silver Dapple</b></td>
+  </tr>
+</table>
 
 Vanilla's horse color roll isn't the whole story anymore. Three coat colors
 never appear on a wild-spawned Horse — they only exist as the payoff of a
@@ -254,7 +257,7 @@ vanilla and are unaffected.
 
 | Coat | Look |
 |---|---|
-| Obsidian | Solid, deep black — darker and glossier than vanilla Black, with no markings |
+| Obsidian | Deep obsidian black with subtle purple flecks — darker than vanilla Black, with no markings |
 | Albino | Solid white with a matching white mane/tail and pink/red eyes (vanilla White keeps a contrasting mane) |
 | Silver Dapple | A metallic silver dapple pattern with no vanilla equivalent |
 
